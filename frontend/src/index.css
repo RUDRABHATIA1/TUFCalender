@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.notes-scrollbar-hide {
+	scrollbar-width: none;
+	-ms-overflow-style: none;
+	scroll-behavior: smooth;
+}
+
+.notes-scrollbar-hide::-webkit-scrollbar {
+	display: none;
+}
